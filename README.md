@@ -1,6 +1,9 @@
 # Minisuper-La-Economica-
 # InventaPlus
 
+Estudiante: Brayan Ariel Duarte Rodriguez
+Numero de cuenta: 202010030283
+
 Programa de escritorio para llevar el inventario y las ventas de Minisuper La Economica.
 
 Es un proyecto de Programacion Orientada a Objetos de la UTH. Esta hecho en Java, con Swing para las ventanas, SQLite para la base de datos, JDBC para guardar los datos, HttpClient para las APIs y Jackson para leer JSON.
@@ -214,11 +217,7 @@ El programa tambien activa `PRAGMA foreign_keys = ON` para respetar las llaves f
 | La base tiene datos raros | Borrar `inventaplus.db` y volver a ejecutar. |
 | NetBeans no reconoce el proyecto | Abrir `pom.xml` como proyecto Maven. |
 
-## 12. Creditos
+## 12. Proyecto academico de Programacion Orientada a Objetos.
 
-Estudiante: Brayan Ariel Duarte Rodriguez
-Numero de cuenta: 202010030283
-
-Proyecto academico de Programacion Orientada a Objetos.
 Universidad Tecnologica de Honduras (UTH).
 Minisuper La Economica.
